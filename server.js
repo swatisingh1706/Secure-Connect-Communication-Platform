@@ -4,8 +4,10 @@ const express = require("express");
 const http = require("http");
 const { Server } = require("socket.io");
 const { connectDB } = require("./config/db");
+const notesRoutes = require("./routes/notesRoutes");
 
 const authRoutes = require("./routes/authRoutes");
+
 
 const app = express();
 const server = http.createServer(app);
@@ -23,6 +25,7 @@ app.get("/", (req, res) => {
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
+app.use("/api/notes", notesRoutes);
 
 const PORT = process.env.PORT || 5000;
 
