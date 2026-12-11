@@ -5,7 +5,7 @@ const http = require("http");
 const { Server } = require("socket.io");
 const { connectDB } = require("./config/db");
 const notesRoutes = require("./routes/notesRoutes");
-const initializeChat = require("./sockets/chatSocket");
+const initializeChat = require("./sockets/chat");
 
 const authRoutes = require("./routes/authRoutes");
 
