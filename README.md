@@ -194,7 +194,6 @@ The screenshots below are included as project testing evidence.
 | Socket.IO real-time chat — browser test | ![Chat evidence 01](screenshots/evidence-07.png) |
 | Socket.IO real-time chat — second browser test | ![Chat evidence 02](screenshots/evidence-08.png) |
 
-> Note: The screenshots are reproduced from the testing-evidence document provided with the project. Keep the `screenshots/` folder alongside this README so the images render correctly on GitHub.
 
 ## Security Notes
 
@@ -202,12 +201,7 @@ The screenshots below are included as project testing evidence.
 - Protected routes verify JWTs before processing requests.
 - Notes are associated with the authenticated user's ID.
 - Environment secrets belong in `.env`, which should remain excluded from version control.
-- This is an academic demonstration project; review and harden configuration, validation, rate limiting, and deployment settings before production use.
 
 ## Author
 
 **Swati Singh**
-
-GitHub: [swatisingh1706](https://github.com/swatisingh1706)
-
-Repository: [Secure-Connect-Communication-Platform](https://github.com/swatisingh1706/Secure-Connect-Communication-Platform)
